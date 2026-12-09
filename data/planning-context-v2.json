@@ -1,0 +1,101 @@
+{
+  "version": "2.0",
+  "status": "Nghiên cứu – không phải hồ sơ được phê duyệt",
+  "planning_6590": {
+    "source": "Nội dung do người dùng cung cấp, chưa đối chiếu văn bản gốc",
+    "date": "2026-10-15",
+    "scope": "Khu đô thị số 6; cơ sở 2; Sơn Đông; không mặc nhiên áp dụng cho BVĐK tỉnh Bến Tre giai đoạn 2",
+    "parcels": [
+      {
+        "sheet": 65,
+        "parcel": 99
+      },
+      {
+        "sheet": 66,
+        "parcel": 24
+      }
+    ],
+    "N11_length_m_approx": 195,
+    "max_floors": 12,
+    "basement_range": [
+      1,
+      2
+    ],
+    "max_coverage": 0.4,
+    "applies_to_phase2": null,
+    "geometry": null
+  },
+  "phase2_2026": {
+    "source": "Nhiệm vụ thiết kế QĐ 890/QĐ-BQL ngày 12/08/2026",
+    "beds": 500,
+    "blocks": 2,
+    "beds_per_block": 250,
+    "floor_limit": 5,
+    "floor_area_m2_range": [
+      13000,
+      14000
+    ],
+    "building_footprint_m2_range": [
+      3500,
+      4000
+    ],
+    "status": "các chỉ tiêu kiểm tra với bản PDF gốc trước khi phát hành hồ sơ nộp thi"
+  },
+  "planning_2021": {
+    "source": "QĐ 1458/QĐ-UBND ngày 25/06/2021",
+    "land_area_m2": 97000,
+    "allocation_m2": {
+      "main": 28803,
+      "support": 16712,
+      "landscape": 28605,
+      "traffic_parking": 22880
+    },
+    "note": "Phải đối chiếu với 105.963 m² từ nhiệm vụ 2026, không tự giãn hình học"
+  },
+  "roads_2025": {
+    "source": "ban-ve-quy-mo.pdf 33 trang, bản vẽ BIM tuyến đường quanh bệnh viện",
+    "reference_pages": {
+      "overall": 3,
+      "roads": "4–14",
+      "traffic_safety": "15–24",
+      "utilities": "25–33"
+    },
+    "geometry_status": "Chưa có tọa độ/hồ sơ IFC gốc; không được suy ra đường kính hay cao độ tuyến ống từ phối cảnh",
+    "nodes": [
+      "QL60",
+      "GOM",
+      "J1",
+      "J2",
+      "END2",
+      "VONG",
+      "HAM_LUONG"
+    ],
+    "edges": [
+      [
+        "QL60",
+        "GOM"
+      ],
+      [
+        "GOM",
+        "J1"
+      ],
+      [
+        "J1",
+        "J2"
+      ],
+      [
+        "J2",
+        "END2"
+      ],
+      [
+        "GOM",
+        "VONG"
+      ],
+      [
+        "VONG",
+        "HAM_LUONG"
+      ]
+    ]
+  },
+  "publication_note": "Quy chế thi tuyển yêu cầu ẩn danh phương án; website công khai chỉ nên giới thiệu dữ liệu tham khảo và không công bố bộ hồ sơ dự thi trước khi kiểm tra quy chế."
+}
