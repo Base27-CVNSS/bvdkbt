@@ -1,0 +1,130 @@
+{
+  "version": "4.0",
+  "date": "2026-12-09",
+  "title": "MẠCH SỐNG XỨ DỪA | thư viện ảnh nghiên cứu",
+  "sourceOfTruth": "Nhiệm vụ thiết kế QĐ 890/QĐ-BQL 12/08/2026 và phụ lục tổng mặt bằng; hình học ảnh AI chưa kiểm định",
+  "categories": {
+    "reference": "Ảnh người dùng cung cấp cho giai đoạn 1, không phải dữ liệu đo đạc",
+    "concept": "Ảnh AI minh họa ý tưởng — hình khối giữa các ảnh có thể khác nhau, không dùng để lập BIM"
+  },
+  "phase2": {
+    "blocks": 2,
+    "bedsPerBlock": 250,
+    "bedsTotal": 500,
+    "maxFloors": 5
+  },
+  "images": [
+    {
+      "id": 1,
+      "src": "assets/visuals/01-gd1-phoi-canh-goc.webp",
+      "caption": "Phối cảnh toàn khu giai đoạn 1 — ảnh người dùng cung cấp",
+      "kind": "reference",
+      "integrityGitBlob": "77935c74204b991c6ddc089bac8f263b16f97d5d"
+    },
+    {
+      "id": 2,
+      "src": "assets/visuals/02-so-do-phan-ky-2-giai-doan.webp",
+      "caption": "Sơ đồ phân kỳ 1.000 giường — hai khối GĐ2",
+      "kind": "concept",
+      "integrityGitBlob": "666712ea7b68133a24a7f4b5bbaa0f8e8a2d28b2"
+    },
+    {
+      "id": 3,
+      "src": "assets/visuals/03-so-do-phan-ky-goc-nhin-khac.webp",
+      "caption": "Phối cảnh so sánh GĐ1–GĐ2, mỗi khối mới 250 giường",
+      "kind": "concept",
+      "integrityGitBlob": "1801a1d07085154657eb29fdb039bf5f16f94132"
+    },
+    {
+      "id": 4,
+      "src": "assets/visuals/04-bang-tong-hop-gd1.webp",
+      "caption": "Bảng nghiên cứu các khu chức năng giai đoạn 1",
+      "kind": "concept",
+      "integrityGitBlob": "b4ccceb78ce8d30e9133c47a0ed24dfcbbfa3f25"
+    },
+    {
+      "id": 5,
+      "src": "assets/visuals/05-tong-the-hai-khoi-gd2.webp",
+      "caption": "Tổng thể giai đoạn 2 — góc nhìn trên cao",
+      "kind": "concept",
+      "integrityGitBlob": "bf9b0088c1ae4589cfed38d4f7c666b8f20308ac"
+    },
+    {
+      "id": 6,
+      "src": "assets/visuals/06-goc-nhin-mat-chinh.webp",
+      "caption": "Toàn khu nhìn từ phía mặt chính",
+      "kind": "concept",
+      "integrityGitBlob": "22a1e87aaeb52df02c648dd2a2a1c4f51ed674d1"
+    },
+    {
+      "id": 7,
+      "src": "assets/visuals/07-tuyen-ky-thuat-phia-sau.webp",
+      "caption": "Góc nhìn phía sau và đường dịch vụ",
+      "kind": "concept",
+      "integrityGitBlob": "6ef5c43d70f2d604a2926ff32303b4e0db341f98"
+    },
+    {
+      "id": 8,
+      "src": "assets/visuals/08-san-don-ket-noi.webp",
+      "caption": "Sân đón và kết nối giữa hai khối nội trú",
+      "kind": "concept",
+      "integrityGitBlob": "b2d46990d9acfa2f6ef96197188462f4c1a3974b"
+    },
+    {
+      "id": 9,
+      "src": "assets/visuals/09-san-vuon-hoi-phuc.webp",
+      "caption": "Không gian sân vườn hồi phục – Mạch sống Xứ Dừa",
+      "kind": "concept",
+      "integrityGitBlob": "7364abd80a09c44d2ad3ed0efd344ec5dc4bf78a"
+    },
+    {
+      "id": 10,
+      "src": "assets/visuals/10-bo-tam-goc-nhin-tham-khao.webp",
+      "caption": "Bộ ảnh tám góc nhìn kiến trúc chữa lành",
+      "kind": "concept",
+      "integrityGitBlob": "e54c780cb330c5951158c06e519ac50fa0495dbf"
+    },
+    {
+      "id": 11,
+      "src": "assets/visuals/11-phoi-canh-toan-the-ngay.webp",
+      "caption": "Phối cảnh tổng thể ban ngày",
+      "kind": "concept",
+      "integrityGitBlob": "91cfa64ccb96d93861e37e0b349adfc202939fbe"
+    },
+    {
+      "id": 12,
+      "src": "assets/visuals/12-nhip-mat-dung-cac-khoi.webp",
+      "caption": "Nghiên cứu nhịp mặt đứng, lam che nắng",
+      "kind": "concept",
+      "integrityGitBlob": "da13aa0e97c2a200f4c825facc40338633d73812"
+    },
+    {
+      "id": 13,
+      "src": "assets/visuals/13-tong-the-tu-truc-phia-truoc.webp",
+      "caption": "Trục cảnh quan và tiếp cận phía trước",
+      "kind": "concept",
+      "integrityGitBlob": "cc1e50be2c8cf2b2b2da9fdc2f3f6640633f1c9d"
+    },
+    {
+      "id": 14,
+      "src": "assets/visuals/14-ket-noi-giao-thong-toan-khu.webp",
+      "caption": "Đường nội bộ, sân bãi và giao thông đi bộ",
+      "kind": "concept",
+      "integrityGitBlob": "cc631a1264cfb3d311b6b147b28d82663775000b"
+    },
+    {
+      "id": 15,
+      "src": "assets/visuals/15-khong-gian-xanh-xu-dua.webp",
+      "caption": "Cảnh quan xanh nhiệt đới, vườn và cây dừa",
+      "kind": "concept",
+      "integrityGitBlob": "3643cbb559a53fa9e4b5c0534397cc682aabd6c0"
+    },
+    {
+      "id": 16,
+      "src": "assets/visuals/16-phoi-canh-toan-the-phat-trien.webp",
+      "caption": "Toàn cảnh ý tưởng mở rộng khuôn viên",
+      "kind": "concept",
+      "integrityGitBlob": "aff4dc79f4f55addbae914af8b8a0f14c80c08a4"
+    }
+  ]
+}
