@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thư viện 3D đồng bộ | Mạch sống Xứ Dừa · BVDKBT</title>
+<meta name="description" content="8 góc nhìn 3D dùng chung một mô hình khối tích bệnh viện, làm rõ hai khối nội trú giai đoạn 2, mỗi khối khoảng 250 giường, trong tổng thể giai đoạn 1.">
+<style>
+:root{color-scheme:dark;--bg:#091d23;--card:#12303a;--text:#e9f5ef;--muted:#b1c7c4;--mint:#bce49b;--terr:#e97656;--line:#ffffff29}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}a{color:var(--mint)}
+header{padding:20px max(4vw,18px);border-bottom:1px solid var(--line);background:#0b252d;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+header a{font-weight:700;text-decoration:none}header nav a{margin-left:16px;font-size:13px;font-weight:500}main{max-width:1480px;margin:auto;padding:26px max(3vw,16px) 70px}
+h1{font-size:clamp(34px,5.2vw,76px);line-height:1.04;letter-spacing:-.045em;margin:16px 0}h2{font-size:clamp(25px,3vw,40px)}p{color:var(--muted)}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:50px;padding:6px 12px;font-size:12px;margin:4px}
+.viewer{background:#a6c6c0;border-radius:18px;overflow:hidden;position:relative;border:1px solid var(--line)}
+#stage{height:min(67vh,730px);min-height:430px;width:100%;touch-action:none}
+.legend{position:absolute;left:15px;top:14px;background:#0b2229e8;border-radius:10px;padding:12px 15px;font-size:12px;max-width:390px}
+.legend span{display:block}.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:middle}
+.tools{padding:10px;display:flex;gap:8px;flex-wrap:wrap;background:#09242add}
+button{cursor:pointer;border-radius:8px;padding:9px 13px;background:#173942;border:1px solid #d3efe046;color:var(--text);font:inherit;font-size:13px}
+button:hover,button.active{background:var(--mint);color:#0b252d}
+.note{background:#3d3421;color:#f5e5ba;padding:12px 16px;border-radius:8px;font-size:13px;margin-top:16px}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden;text-align:left;padding:0;display:block}
+.tile img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#bac9c6}
+.tile-copy{padding:12px 14px 15px}.tile-title{font-weight:700;display:block}.tile small{color:var(--muted)}.tile.active{outline:2px solid var(--terr)}
+.callout{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:25px 0}
+.card{padding:18px;background:var(--card);border-radius:11px}.card b{font-size:27px;color:var(--mint);display:block}
+footer{padding:35px max(4vw,18px);border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media(max-width:920px){.gallery{grid-template-columns:repeat(2,1fr)}.callout{grid-template-columns:1fr}}@media(max-width:520px){.gallery{grid-template-columns:1fr 1fr;gap:8px}.tile-copy{padding:9px}.tile-title{font-size:13px}.legend{position:relative;top:auto;left:auto;margin:10px;background:#0b2229}#stage{min-height:360px;height:55vh}}
+</style></head>
+<body><header><a href="./">BVDKBT / MẠCH SỐNG XỨ DỪA</a><nav><a href="./#model">Mô hình 3D cũ</a><a href="./#competition-narrative">Thuyết minh</a><a href="docs/THUYET_MINH_TONG_HOP_V3.md">Hồ sơ V3</a></nav></header>
+<main><div style="color:var(--mint);letter-spacing:.18em;font-size:12px;font-weight:800">PHỐI CẢNH ĐỒNG BỘ · BẢN NGHIÊN CỨU</div><h1>Một khuôn viên.<br>Hai giai đoạn. Tám góc nhìn.</h1>
+<p>Hai khối nội trú bổ sung (mỗi khối khoảng 250 giường) được đánh dấu bằng màu đất nung và đặt tại hai đầu cụm nội trú. Toàn bộ góc nhìn phía dưới được dựng từ <b>cùng một mô hình 3D tham số</b>, dựa trên cách đọc vị trí tương quan tại phụ lục tổng mặt bằng trang 14, QĐ 890/QĐ-BQL (2026).</p>
+<div class="callout"><div class="card"><b>500</b>giường hiện hữu theo giai đoạn 1</div><div class="card"><b>2 × 250</b>giường nội trú bổ sung giai đoạn 2</div><div class="card"><b>8</b>góc nhìn tương tác, dùng chung hình học</div></div>
+<div class="viewer"><div id="stage" role="img" aria-label="Mô hình 3D phối cảnh cả hai giai đoạn"></div><div class="legend"><strong>PHÂN KỲ MÀU SẮC</strong><span><i class="sw" style="background:#e4e9e7"></i>Giai đoạn 1: khối chính, nội trú và phụ trợ</span><span><i class="sw" style="background:#d95b41"></i>Giai đoạn 2: hai khối nội trú 250 giường</span><span><i class="sw" style="background:#ebbc78"></i>Hành lang kết nối đề xuất</span></div></div>
+<div class="tools"><button id="showAll" class="active">Toàn khu</button><button id="showPhase1">Chỉ giai đoạn 1</button><button id="showPhase2">Chỉ giai đoạn 2</button><button id="reset">Đặt lại góc nhìn</button><button id="save">Tải ảnh góc đang xem</button></div>
+<div class="note">Đây là bản phục dựng hình khối <b>nghiên cứu</b>. Mặt đứng, số tầng trong từng khối, kích thước, cao độ và khoảng cách đang thể hiện theo tham số minh họa; chưa được kiểm chứng bằng DWG/DXF/IFC hay mô hình công trình giai đoạn 1. Các ảnh AI ở những lần trước có hình khối chưa hoàn toàn thống nhất với nhau, vì vậy không dùng để xác nhận tọa độ hoặc thiết kế đã phê duyệt.</div>
+<section id="eight"><h2>Tám phối cảnh từ một mô hình</h2><p>Chọn một góc nhìn để chuyển camera trên mô hình phía trên. Ảnh xem trước được render tự động từ chính mô hình này khi mở trang, vì vậy giữ nguyên vị trí hai khối và màu sắc phân kỳ.</p><div class="gallery" id="gallery"></div></section>
+<section><h2>Đối chiếu với phối cảnh được cung cấp</h2><p>Nguyên tắc xuyên suốt là giữ khối đón tiếp hình cung của giai đoạn 1, các khối nội trú mái ngang liên kết, hệ thống đường bao quanh và cảnh quan xứ Dừa. Mô hình này giúp nhận diện vị trí giai đoạn 2 chứ chưa thay thế bản phối cảnh chất lượng cao từ Blender hoặc BIM; ảnh gốc và ảnh AI vẫn phải được đối chiếu và biên tập trước khi dùng trong bộ bảng nộp thi.</p><p><a href="docs/THUYET_MINH_TONG_HOP_V3.md">Xem cơ sở lập luận và các yêu cầu kiểm toán BIM</a></p></section>
+</main><footer>BVĐK tỉnh Bến Tre – giai đoạn 2 · Bản nghiên cứu độc lập, không phải phương án được duyệt và không đại diện cho chủ đầu tư. Không dùng mô hình minh họa để chứng minh tuân thủ quy hoạch/PCCC.</footer>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/controls/OrbitControls.js';
+const root=document.getElementById('stage'),scene=new THREE.Scene();scene.background=new THREE.Color('#b9d2ca');
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;root.appendChild(renderer.domElement);
+const cam=new THREE.PerspectiveCamera(38,1,.1,1200);const controls=new OrbitControls(cam,renderer.domElement);
+controls.enableDamping=true;controls.maxPolarAngle=Math.PI/2.02;controls.maxDistance=580;controls.minDistance=40;controls.target.set(0,6,0);
+scene.add(new THREE.HemisphereLight(0xeaf9fa,0x718a73,2.35));
+const sun=new THREE.DirectionalLight(0xffedc8,2.7);sun.position.set(90,210,100);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=-260;sun.shadow.camera.right=260;sun.shadow.camera.top=260;sun.shadow.camera.bottom=-260;sun.shadow.camera.near=1;sun.shadow.camera.far=500;scene.add(sun);
+function mat(color,roughness=1){return new THREE.MeshStandardMaterial({color,roughness})}
+const grass=mat('#77a175'),road=mat('#69777b'),stone=mat('#d1c8b0'),white=mat('#e8ece8'),roof=mat('#86959a'),phase=mat('#d86448'),phaseRoof=mat('#a94836'),gold=mat('#e1ac5c'),treeLeaf=mat('#40835c'),treeWood=mat('#6c513b');
+const all=new THREE.Group(),p1=new THREE.Group(),p2=new THREE.Group(),link=new THREE.Group();scene.add(all,p1,p2,link);
+function point(x,y){return [(x-408)*.54,(y-410)*.54]}
+function slab(poly,height,material,parent,baseY=0){
+ const shape=new THREE.Shape();poly.forEach((p,i)=>{const [x,z]=point(...p);i?shape.lineTo(x,-z):shape.moveTo(x,-z)});shape.closePath();
+ const mesh=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:height,bevelEnabled:false}),material);
+ mesh.rotation.x=-Math.PI/2;mesh.position.y=baseY;mesh.castShadow=true;mesh.receiveShadow=true;parent.add(mesh);return mesh
+}
+const site=[[90,403],[495,137],[742,533],[453,689],[419,610],[373,565],[155,456]];
+slab(site,.35,grass,all,-.5);
+slab([[20,365],[536,31],[562,66],[48,414]],.15,road,all);
+slab([[499,140],[521,126],[776,532],[744,546]],.15,road,all);
+slab([[450,680],[744,537],[757,560],[464,705]],.15,road,all);
+slab([[153,450],[372,557],[419,608],[458,693],[440,701],[396,619],[365,577],[143,463]],.14,road,all);
+function building(polys,floors,target,color,cap){
+ polys.forEach(poly=>{for(let f=0;f<floors;f++){slab(poly,3.8,color,target,f*4.05);slab(poly,.2,f===floors-1?cap:stone,target,f*4.05+3.8)}})
+}
+const main=[[431,323],[469,299],[488,316],[515,350],[548,370],[580,379],[624,383],[657,419],[615,446],[570,440],[524,418],[480,392],[449,359]];
+const inpatient=[
+ [[360,427],[428,384],[449,407],[377,462]],
+ [[396,481],[462,421],[484,443],[418,505]],
+ [[441,525],[494,450],[518,465],[464,548]]
+];
+const supports=[
+ [[219,443],[270,414],[294,443],[250,471]],
+ [[326,500],[351,477],[370,504],[341,525]],
+ [[373,550],[401,529],[430,557],[399,582]],
+ [[432,602],[458,579],[477,606],[451,627]],
+ [[561,531],[585,512],[611,539],[582,559]],
+ [[307,267],[369,232],[390,264],[324,306]],
+ [[406,207],[505,149],[525,187],[420,250]]
+];
+building([main],4,p1,white,roof);building(inpatient,5,p1,white,roof);building(supports,1,p1,white,roof);
+const p2a=[[334,378],[419,346],[434,374],[350,410]];
+const p2b=[[501,558],[538,466],[565,479],[530,580]];
+building([p2a,p2b],5,p2,phase,phaseRoof);
+slab([[345,406],[356,403],[386,440],[374,447]],3,gold,link,4);
+slab([[478,532],[491,519],[522,541],[510,555]],3,gold,link,4);
+function palm(x,z,s=1){const g=new THREE.Group();g.position.set(x,0,z);all.add(g);
+const t=new THREE.Mesh(new THREE.CylinderGeometry(.24*s,.39*s,4.4*s,7),treeWood);t.position.y=2.2*s;g.add(t);
+for(let k=0;k<4;k++){const f=new THREE.Mesh(new THREE.IcosahedronGeometry(2.1*s,1),treeLeaf);f.position.set(Math.cos(k*1.57)*1.1*s,5.0*s,Math.sin(k*1.57)*1.1*s);g.add(f)}}
+for(let i=0;i<15;i++){palm(-125+i*17,-98,.78);palm(-115+i*17,124,.76)}
+for(let i=0;i<8;i++){palm(135,-85+i*23,.68);palm(-141,-70+i*23,.7)}
+function textSign(str,x,z,y,w=46){const canvas=document.createElement('canvas');canvas.width=850;canvas.height=115;const c=canvas.getContext('2d');
+c.fillStyle='#102a32e8';c.fillRect(0,0,850,115);c.font='bold 47px system-ui,sans-serif';c.textAlign='center';c.fillStyle='#f9fff5';c.fillText(str,425,76);
+const m=new THREE.SpriteMaterial({map:new THREE.CanvasTexture(canvas),transparent:true,depthTest:false});const s=new THREE.Sprite(m);
+const [px,pz]=point(x,z);s.position.set(px,y,pz);s.scale.set(w,6,1);scene.add(s);return s}
+const signs=[textSign('GĐ2 · KHỐI 01 · 250 GIƯỜNG',383,364,29,74),textSign('GĐ2 · KHỐI 02 · 250 GIƯỜNG',542,524,29,74),textSign('GĐ1 · 500 GIƯỜNG',548,366,30,56)];
+const presets=[
+ ['01 — Tổng thể nhìn chéo', [190,175,240]],
+ ['02 — Toàn cảnh từ cao', [5,310,205]],
+ ['03 — Mặt bằng phân kỳ', [.1,400,.1]],
+ ['04 — Nhìn từ đường chính', [0,95,315]],
+ ['05 — Nhìn từ phía Tây', [-310,100,20]],
+ ['06 — Nhìn từ phía Đông', [295,105,-65]],
+ ['07 — Hai khối và sân nội trú', [75,110,-275]],
+ ['08 — Góc nhìn cổng và đường nội bộ', [-160,105,-250]]
+];
+function move(i){const c=presets[i][1];cam.position.set(...c);controls.target.set(0,6,0);controls.update();document.querySelectorAll('.tile').forEach((x,n)=>x.classList.toggle('active',i===n))}
+function view(which){p1.visible=which!=='phase2';p2.visible=which!=='phase1';link.visible=which==='all';signs[0].visible=signs[1].visible=which!=='phase1';signs[2].visible=which!=='phase2';
+['showAll','showPhase1','showPhase2'].forEach((id,i)=>document.getElementById(id).classList.toggle('active',i==={all:0,phase1:1,phase2:2}[which]))}
+document.getElementById('showAll').onclick=()=>view('all');
+document.getElementById('showPhase1').onclick=()=>view('phase1');
+document.getElementById('showPhase2').onclick=()=>view('phase2');
+document.getElementById('reset').onclick=()=>move(0);
+document.getElementById('save').onclick=()=>{renderer.render(scene,cam);const a=document.createElement('a');a.href=renderer.domElement.toDataURL('image/png');a.download='BVDKBT-Mach-Song-Xu-Dua-view.png';a.click()};
+function size(){const w=Math.max(root.clientWidth,320),h=Math.max(root.clientHeight,360);renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}window.addEventListener('resize',size);
+function makeGallery(){
+ const g=document.getElementById('gallery'),current=cam.position.clone(),oldTarget=controls.target.clone(),w=root.clientWidth,h=root.clientHeight;
+ renderer.setPixelRatio(1);renderer.setSize(430,242,false);cam.aspect=430/242;cam.updateProjectionMatrix();
+ for(const [i,p] of presets.entries()){
+  cam.position.set(...p[1]);cam.lookAt(0,6,0);renderer.render(scene,cam);
+  const tile=document.createElement('button');tile.className='tile';tile.type='button';tile.setAttribute('aria-label','Xem '+p[0]);
+  const img=document.createElement('img');img.loading='lazy';img.alt='Góc nhìn 3D '+p[0]+' của mô hình bệnh viện';img.src=renderer.domElement.toDataURL('image/jpeg',.73);
+  const copy=document.createElement('div');copy.className='tile-copy';
+  const strong=document.createElement('span');strong.className='tile-title';strong.textContent=p[0];
+  const small=document.createElement('small');small.textContent='Từ mô hình 3D thống nhất · minh họa';
+  copy.append(strong,small);tile.append(img,copy);tile.onclick=()=>{move(i);root.scrollIntoView({behavior:'smooth',block:'center'})};g.append(tile);
+ }
+ cam.position.copy(current);controls.target.copy(oldTarget);controls.update();renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+}
+size();move(0);makeGallery();view('all');renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,cam)});
+</script></body></html>
