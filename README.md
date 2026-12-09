@@ -63,3 +63,16 @@ Nguồn công khai kiểm tra thời gian thi tuyển: [Báo Vĩnh Long, 09/11/2
 - [Dữ liệu pháp lý phân loại V2](data/planning-context-v2.json).
 
 **Tình trạng:** Toàn bộ nội dung là hồ sơ nghiên cứu, không xác nhận đạt yêu cầu nộp thi. Số liệu diện tích sàn 13.500 m² và 500 giường là trường hợp nghiên cứu tính toán; chưa được kiểm toán theo mặt bằng, BIM, PCCC, năng lực hạ tầng và dự toán. Nội dung phương án chính thức cần ẩn danh theo quy chế; không công khai các thông tin nhận diện cá nhân trong bản gửi dự thi.
+
+
+## Phối cảnh đồng bộ — V4 (09/12/2026)
+
+**Website:** [Mạch sống Xứ Dừa](https://base27-cvnss.github.io/bvdkbt/) · [16 ảnh, phân loại nguồn](https://base27-cvnss.github.io/bvdkbt/anh-minh-hoa.html) · [8 góc nhìn cùng một mô hình](https://base27-cvnss.github.io/bvdkbt/phoi-canh.html)
+
+- `assets/visuals/01-gd1-phoi-canh-goc.webp`: ảnh phối cảnh giai đoạn 1 do người dùng cung cấp, dùng để nghiên cứu ngôn ngữ kiến trúc và bố cục.
+- `assets/visuals/02-*.webp` đến `16-*.webp`: 15 ảnh AI phối cảnh, bảng phân kỳ, sân vườn và góc nhìn nghiên cứu, **không được coi là bản vẽ phê duyệt hay dữ liệu BIM**.
+- `data/visual-gallery-v4.json`: danh mục nguồn ảnh; `anh-minh-hoa.html`: bộ lọc và xem ảnh lớn; `phoi-canh.html`: tám camera lấy từ một mô hình Three.js.
+- `docs/VISUAL_CONSISTENCY.md`: quy trình đối chiếu hình học, nhãn nguồn, quy tắc ra ảnh.
+- `index.html`: tích hợp mô hình 3D mới (iframe chế độ embedded) và bốn ảnh xem trước.
+
+**Giới hạn:** Các ảnh AI tạo tại nhiều lần có thể khác nhau về hình khối, lối đón hoặc vật liệu. Cách xử lý đúng là lưu đầy đủ trong thư viện nghiên cứu, đồng thời chỉ coi tám góc nhìn WebGL từ một mô hình là hình học minh họa thống nhất. Cả hai chưa phải Blender/BIM đã kiểm định, chưa chứng minh mặt bằng 500 giường/PCCC. Bảo vệ ẩn danh phương án thi tuyển.
