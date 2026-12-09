@@ -1,0 +1,36 @@
+{
+  "status": "archived_only",
+  "source": "Sáu ảnh tham khảo do người dùng cung cấp lúc bắt đầu dự án. Ảnh 04 và 05 trùng nội dung. Ảnh 02–06 mô tả một hình khối cao tầng khác phối cảnh GĐ1 chuẩn nên không dùng làm hình học công trình GĐ2.",
+  "images": [
+    {
+      "path": "assets/archive-references/ref-01.webp",
+      "sha": "b63677b05eaed30b64b1e84d1bbebbbc1a34553c",
+      "note": "Bản tham khảo giai đoạn 1, dùng đối chiếu"
+    },
+    {
+      "path": "assets/archive-references/ref-02.webp",
+      "sha": "d402d7d6715d26e89494939c8bf75c36be713627",
+      "note": "Mặt đứng cao tầng tham khảo, không phải cơ sở hình học giai đoạn 2"
+    },
+    {
+      "path": "assets/archive-references/ref-03.webp",
+      "sha": "585330ceadf641293065353f61b1e358db09bd29",
+      "note": "Mặt đứng cao tầng tham khảo, không phải cơ sở hình học giai đoạn 2"
+    },
+    {
+      "path": "assets/archive-references/ref-04.webp",
+      "sha": "a358976f8bdaebbc88f187e19dcee2288ff0b217",
+      "note": "Hình cao tầng tham khảo trùng lặp, không phải hình học giai đoạn 2"
+    },
+    {
+      "path": "assets/archive-references/ref-05.webp",
+      "sha": "a358976f8bdaebbc88f187e19dcee2288ff0b217",
+      "note": "Hình cao tầng tham khảo trùng lặp, không phải hình học giai đoạn 2"
+    },
+    {
+      "path": "assets/archive-references/ref-06.webp",
+      "sha": "bc6d3392f3f2ab6bb28cb2d9690be286e19a37b7",
+      "note": "Mặt đứng cao tầng tham khảo, không phải cơ sở hình học giai đoạn 2"
+    }
+  ]
+}
