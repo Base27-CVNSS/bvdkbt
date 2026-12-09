@@ -54,3 +54,12 @@ Các PDF không tự động đưa lên repo để tránh công bố tài liệu
 Website tĩnh: mở `index.html` trên trình duyệt hiện đại có Internet. GitHub Pages: Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
 
 Nguồn công khai kiểm tra thời gian thi tuyển: [Báo Vĩnh Long, 09/11/2026](https://baovinhlong.com.vn/xa-hoi/202611/to-chuc-thi-tuyen-phuong-an-kien-truc-du-an-benh-vien-da-khoa-tinh-ben-tre-giai-doan-2-ed07677/) (hạn cuối 15h ngày 12/12/2026; phải đối chiếu lại Quy chế chính thức).
+
+
+## Thuyết minh dự thi — bản nghiên cứu V3 (09/12/2026)
+
+- [THUYẾT MINH TỔNG HỢP V3](docs/THUYET_MINH_TONG_HOP_V3.md): 15 chương từ triết lý kiến trúc, dữ liệu quy hoạch, cân bằng 500 giường, giao thông bệnh viện, nội trú, mặt đứng, kết cấu, hạ tầng, BIM, an toàn, khái toán, bảng vẽ và kiểm toán rủi ro.
+- [Hồ sơ bổ sung V2](docs/HO_SO_BO_SUNG_V2.md): đối chiếu quy hoạch và công trình đường quanh bệnh viện.
+- [Dữ liệu pháp lý phân loại V2](data/planning-context-v2.json).
+
+**Tình trạng:** Toàn bộ nội dung là hồ sơ nghiên cứu, không xác nhận đạt yêu cầu nộp thi. Số liệu diện tích sàn 13.500 m² và 500 giường là trường hợp nghiên cứu tính toán; chưa được kiểm toán theo mặt bằng, BIM, PCCC, năng lực hạ tầng và dự toán. Nội dung phương án chính thức cần ẩn danh theo quy chế; không công khai các thông tin nhận diện cá nhân trong bản gửi dự thi.
