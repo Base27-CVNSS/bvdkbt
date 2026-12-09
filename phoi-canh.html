@@ -25,6 +25,10 @@ button:hover,button.active{background:var(--mint);color:#0b252d}
 .card{padding:18px;background:var(--card);border-radius:11px}.card b{font-size:27px;color:var(--mint);display:block}
 footer{padding:35px max(4vw,18px);border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 @media(max-width:920px){.gallery{grid-template-columns:repeat(2,1fr)}.callout{grid-template-columns:1fr}}@media(max-width:520px){.gallery{grid-template-columns:1fr 1fr;gap:8px}.tile-copy{padding:9px}.tile-title{font-size:13px}.legend{position:relative;top:auto;left:auto;margin:10px;background:#0b2229}#stage{min-height:360px;height:55vh}}
+
+/* Embedded 3D viewer on the project homepage */
+body.embedded header,body.embedded footer,body.embedded main>:not(.viewer):not(.tools):not(.note){display:none!important}
+body.embedded main{padding:0;max-width:none}body.embedded .viewer{border-radius:0}body.embedded #stage{height:min(65vh,610px);min-height:450px}body.embedded .note{border-radius:0;margin:0}
 </style></head>
 <body><header><a href="./">BVDKBT / MẠCH SỐNG XỨ DỪA</a><nav><a href="./#model">Mô hình 3D cũ</a><a href="./#competition-narrative">Thuyết minh</a><a href="docs/THUYET_MINH_TONG_HOP_V3.md">Hồ sơ V3</a></nav></header>
 <main><div style="color:var(--mint);letter-spacing:.18em;font-size:12px;font-weight:800">PHỐI CẢNH ĐỒNG BỘ · BẢN NGHIÊN CỨU</div><h1>Một khuôn viên.<br>Hai giai đoạn. Tám góc nhìn.</h1>
@@ -37,7 +41,7 @@ footer{padding:35px max(4vw,18px);border-top:1px solid var(--line);color:var(--m
 <section><h2>Đối chiếu với phối cảnh được cung cấp</h2><p>Nguyên tắc xuyên suốt là giữ khối đón tiếp hình cung của giai đoạn 1, các khối nội trú mái ngang liên kết, hệ thống đường bao quanh và cảnh quan xứ Dừa. Mô hình này giúp nhận diện vị trí giai đoạn 2 chứ chưa thay thế bản phối cảnh chất lượng cao từ Blender hoặc BIM; ảnh gốc và ảnh AI vẫn phải được đối chiếu và biên tập trước khi dùng trong bộ bảng nộp thi.</p><p><a href="docs/THUYET_MINH_TONG_HOP_V3.md">Xem cơ sở lập luận và các yêu cầu kiểm toán BIM</a></p></section>
 </main><footer>BVĐK tỉnh Bến Tre – giai đoạn 2 · Bản nghiên cứu độc lập, không phải phương án được duyệt và không đại diện cho chủ đầu tư. Không dùng mô hình minh họa để chứng minh tuân thủ quy hoạch/PCCC.</footer>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js"}}</script>
-<script type="module">
+<script>if(new URLSearchParams(location.search).has("embed"))document.body.classList.add("embedded");</script><script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/controls/OrbitControls.js';
 const root=document.getElementById('stage'),scene=new THREE.Scene();scene.background=new THREE.Color('#b9d2ca');
