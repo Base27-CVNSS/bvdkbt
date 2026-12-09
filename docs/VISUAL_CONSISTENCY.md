@@ -38,3 +38,7 @@
 5. Kiểm toán quy chế thi tuyển và yêu cầu **ẩn danh** trước khi phổ biến bộ hồ sơ nộp chính thức.
 
 **Trạng thái:** đã công bố thư viện ảnh và mô hình tám camera dạng WebGL, chưa tạo/kiểm định file Blender `.blend`, IFC `.ifc`, hay phối cảnh từ bản thiết kế chính thức.
+## 6. Kho tham khảo ban đầu (không đồng bộ hình học)
+- `assets/archive-references/ref-01.webp..ref-06.webp` và `data/archive-references.json` lưu lại sáu ảnh người dùng cung cấp ban đầu.
+- Trong đó ref-02..06 là các khối cao tầng khác kiểu hình khối khuôn viên giai đoạn 1; ref-04 trùng với ref-05. Chúng là **tư liệu tham khảo/đối chiếu**, không được tự gắn nhãn GĐ2, 250 giường hoặc công trình được duyệt.
+- Bộ sưu tập hiển thị riêng ở trang `anh-minh-hoa.html#archive`, thu gọn theo mặc định để không gây nhầm lẫn.
