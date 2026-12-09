@@ -76,3 +76,8 @@ Nguồn công khai kiểm tra thời gian thi tuyển: [Báo Vĩnh Long, 09/11/2
 - `index.html`: tích hợp mô hình 3D mới (iframe chế độ embedded) và bốn ảnh xem trước.
 
 **Giới hạn:** Các ảnh AI tạo tại nhiều lần có thể khác nhau về hình khối, lối đón hoặc vật liệu. Cách xử lý đúng là lưu đầy đủ trong thư viện nghiên cứu, đồng thời chỉ coi tám góc nhìn WebGL từ một mô hình là hình học minh họa thống nhất. Cả hai chưa phải Blender/BIM đã kiểm định, chưa chứng minh mặt bằng 500 giường/PCCC. Bảo vệ ẩn danh phương án thi tuyển.
+
+### Kho 6 ảnh tham khảo ban đầu (lưu riêng)
+
+- `assets/archive-references/ref-01.webp` đến `ref-06.webp` và `data/archive-references.json` là sáu ảnh đầu vào được lưu để đối chiếu, không đưa vào bộ phối cảnh chuẩn. Trong đó ref-04 và ref-05 là ảnh trùng, ref-02 đến ref-06 thể hiện hình khối cao tầng không khớp bản tổng thể GĐ1 đã chọn.
+- Trang `anh-minh-hoa.html#archive` hiển thị nhóm này trong mục thu gọn, để tránh nhầm các phương án khác nhau với hồ sơ chính thức.
